@@ -1,0 +1,1 @@
+just a basic RAG application to ask questions about youtube
